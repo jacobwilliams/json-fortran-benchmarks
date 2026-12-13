@@ -34,3 +34,7 @@
 # other:
 .DS_Store
 build/
+
+# pixi environments
+.pixi/*
+!.pixi/config.toml
