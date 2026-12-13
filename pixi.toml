@@ -6,6 +6,10 @@ platforms = ["osx-arm64", "linux-64", "osx-64", "win-64"]
 version = "0.1.0"
 
 [tasks]
+build = "fpm build --profile release"
+test = "sh run_tests.sh"
+generate = "python generate_benchmark_files.py"
+bench = "python run_benchmarks.py"
 
 [dependencies]
 gfortran = ">=16.2.0,<16.3"

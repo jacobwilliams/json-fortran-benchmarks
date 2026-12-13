@@ -38,3 +38,7 @@ build/
 # pixi environments
 .pixi/*
 !.pixi/config.toml
+
+# generated benchmark files (see generate_benchmark_files.py)
+data/
+__pycache__/

@@ -3,14 +3,14 @@ version = "0.1.0"
 license = "BSD-3"
 author = "Jacob Williams"
 maintainer = "Jacob Williams"
-copyright = "Copyright 2021, Jacob Williams"
+copyright = "Copyright 2026, Jacob Williams"
 
 [dependencies]
-rojff = { git = "https://gitlab.com/everythingfunctional/rojff.git", tag = "v2.0.1" }
-json-fortran = { git = "https://github.com/jacobwilliams/json-fortran.git", tag = "9.1.0" }
-toml-f = {git = "https://github.com/toml-f/toml-f.git", tag = "v0.4.3"}
-jonquil = {git = "https://github.com/toml-f/jonquil.git", tag = "v0.3.0"}
-jsonf = {git = "https://github.com/JeffIrwin/jsonf.git"}
+rojff = { git = "https://gitlab.com/everythingfunctional/rojff.git", tag = "v2.0.3" }
+json-fortran = { git = "https://github.com/jacobwilliams/json-fortran.git", tag = "10.0.0" }
+toml-f = {git = "https://github.com/toml-f/toml-f.git", tag = "v0.5.2"}
+jonquil = {git = "https://github.com/toml-f/jonquil.git", tag = "v0.3.2"}
+jsonf = {git = "https://github.com/JeffIrwin/jsonf.git", rev = "9e251352036bae988dd8d9818d003621de10abbb"}  # no tags; latest commit
 
 [build]
 auto-executables = true

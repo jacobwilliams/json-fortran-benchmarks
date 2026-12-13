@@ -1,0 +1,983 @@
+{
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "files": [
+    {
+      "name": "canada",
+      "path": "canada.json",
+      "label": "canada",
+      "size_class": "medium",
+      "bytes": 2251051
+    },
+    {
+      "name": "numeric_small",
+      "path": "data/numeric_small.json",
+      "label": "numeric",
+      "size_class": "small",
+      "bytes": 15553
+    },
+    {
+      "name": "strings_small",
+      "path": "data/strings_small.json",
+      "label": "strings",
+      "size_class": "small",
+      "bytes": 10836
+    },
+    {
+      "name": "records_small",
+      "path": "data/records_small.json",
+      "label": "records",
+      "size_class": "small",
+      "bytes": 10544
+    },
+    {
+      "name": "nested_small",
+      "path": "data/nested_small.json",
+      "label": "nested",
+      "size_class": "small",
+      "bytes": 11006
+    },
+    {
+      "name": "numeric_medium",
+      "path": "data/numeric_medium.json",
+      "label": "numeric",
+      "size_class": "medium",
+      "bytes": 1005432
+    },
+    {
+      "name": "strings_medium",
+      "path": "data/strings_medium.json",
+      "label": "strings",
+      "size_class": "medium",
+      "bytes": 1000562
+    },
+    {
+      "name": "records_medium",
+      "path": "data/records_medium.json",
+      "label": "records",
+      "size_class": "medium",
+      "bytes": 1006057
+    },
+    {
+      "name": "nested_medium",
+      "path": "data/nested_medium.json",
+      "label": "nested",
+      "size_class": "medium",
+      "bytes": 1007529
+    },
+    {
+      "name": "numeric_large",
+      "path": "data/numeric_large.json",
+      "label": "numeric",
+      "size_class": "large",
+      "bytes": 20000457
+    },
+    {
+      "name": "strings_large",
+      "path": "data/strings_large.json",
+      "label": "strings",
+      "size_class": "large",
+      "bytes": 20000053
+    },
+    {
+      "name": "records_large",
+      "path": "data/records_large.json",
+      "label": "records",
+      "size_class": "large",
+      "bytes": 20110177
+    },
+    {
+      "name": "nested_large",
+      "path": "data/nested_large.json",
+      "label": "nested",
+      "size_class": "large",
+      "bytes": 20132851
+    }
+  ],
+  "results": {
+    "canada": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 9191,
+        "median": 0.000103,
+        "min": 9.5e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 19,
+        "median": 0.052536,
+        "min": 0.051045
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 36,
+        "median": 0.027372,
+        "min": 0.026797
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 22,
+        "median": 0.047021,
+        "min": 0.046169
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 12,
+        "median": 0.085989,
+        "min": 0.084872
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 6,
+        "median": 0.188657,
+        "min": 0.186689
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.346806,
+        "min": 0.346349
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.600136,
+        "min": 0.594903
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 73,
+        "median": 0.01340508,
+        "min": 0.01304821
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 167,
+        "median": 0.005959875,
+        "min": 0.005742334
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 51,
+        "median": 0.01970683,
+        "min": 0.01932296
+      }
+    },
+    "numeric_small": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 1.2e-05,
+        "min": 1.1e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 2809,
+        "median": 0.000345,
+        "min": 0.000319
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 5158,
+        "median": 0.000193,
+        "min": 0.000178
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 3347,
+        "median": 0.000298,
+        "min": 0.000271
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 1930,
+        "median": 0.000514,
+        "min": 0.000473
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 747,
+        "median": 0.001312,
+        "min": 0.001222
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 2406,
+        "median": 0.000414,
+        "min": 0.000384
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 244,
+        "median": 0.004011,
+        "min": 0.003774
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 9.4458e-05,
+        "min": 8.683302e-05
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 4.695903e-05,
+        "min": 4.345796e-05
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 7281,
+        "median": 0.0001365,
+        "min": 0.000125333
+      }
+    },
+    "strings_small": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 1.2e-05,
+        "min": 1.1e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 7.2e-05,
+        "min": 6.4e-05
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 7.2e-05,
+        "min": 6.5e-05
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 7.2e-05,
+        "min": 6.6e-05
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 1253,
+        "median": 0.000792,
+        "min": 0.000733
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 1206,
+        "median": 0.000811,
+        "min": 0.000751
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 1305,
+        "median": 0.000757,
+        "min": 0.000712
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 1082,
+        "median": 0.000885,
+        "min": 0.000809
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.116694e-05,
+        "min": 2.854201e-05
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.029197e-05,
+        "min": 2.808403e-05
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 4.654098e-05,
+        "min": 4.349998e-05
+      }
+    },
+    "records_small": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 1.2e-05,
+        "min": 1.1e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 5798,
+        "median": 0.000166,
+        "min": 0.000153
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 6272,
+        "median": 0.000157,
+        "min": 0.000144
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 4278,
+        "median": 0.000229,
+        "min": 0.000216
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 2584,
+        "median": 0.000375,
+        "min": 0.000352
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 1824,
+        "median": 0.00052,
+        "min": 0.000482
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 3075,
+        "median": 0.000322,
+        "min": 0.000301
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 1018,
+        "median": 0.000981,
+        "min": 0.000933
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.154203e-05,
+        "min": 2.929196e-05
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 2.579193e-05,
+        "min": 2.395897e-05
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 4.362501e-05,
+        "min": 4.033302e-05
+      }
+    },
+    "nested_small": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 1.2e-05,
+        "min": 1.1e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 7163,
+        "median": 0.000135,
+        "min": 0.000126
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 7872,
+        "median": 0.000126,
+        "min": 0.000116
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 5184,
+        "median": 0.000191,
+        "min": 0.000177
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 3657,
+        "median": 0.00027,
+        "min": 0.000253
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 2383,
+        "median": 0.000413,
+        "min": 0.000389
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 4184,
+        "median": 0.000236,
+        "min": 0.000222
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 1060,
+        "median": 0.000937,
+        "min": 0.000892
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 2.558308e-05,
+        "min": 2.366595e-05
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 2.345804e-05,
+        "min": 2.174999e-05
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.60409e-05,
+        "min": 3.329106e-05
+      }
+    },
+    "numeric_medium": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.3e-05,
+        "min": 3e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 42,
+        "median": 0.0231865,
+        "min": 0.022818
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 80,
+        "median": 0.0124615,
+        "min": 0.012285
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 51,
+        "median": 0.019785,
+        "min": 0.019297
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 27,
+        "median": 0.036979,
+        "min": 0.036481
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 12,
+        "median": 0.0869555,
+        "min": 0.083538
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 34,
+        "median": 0.029842,
+        "min": 0.029214
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 4,
+        "median": 0.2615585,
+        "min": 0.259836
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 171,
+        "median": 0.005788417,
+        "min": 0.005679875
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 356,
+        "median": 0.002795375,
+        "min": 0.002710209
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 111,
+        "median": 0.008792541,
+        "min": 0.008346834
+      }
+    },
+    "strings_medium": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.3e-05,
+        "min": 3e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 166,
+        "median": 0.005948,
+        "min": 0.005678
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 166,
+        "median": 0.006,
+        "min": 0.005689
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 161,
+        "median": 0.005894,
+        "min": 0.00577
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 13,
+        "median": 0.076638,
+        "min": 0.07323
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 14,
+        "median": 0.075549,
+        "min": 0.074804
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 14,
+        "median": 0.0739985,
+        "min": 0.071657
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 13,
+        "median": 0.081742,
+        "min": 0.080436
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 379,
+        "median": 0.002535625,
+        "min": 0.002239916
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 380,
+        "median": 0.002533479,
+        "min": 0.00234125
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 271,
+        "median": 0.003613541,
+        "min": 0.003392583
+      }
+    },
+    "records_medium": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.3e-05,
+        "min": 3e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 63,
+        "median": 0.01585,
+        "min": 0.015549
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 67,
+        "median": 0.014989,
+        "min": 0.014759
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 44,
+        "median": 0.0226365,
+        "min": 0.021646
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 29,
+        "median": 0.035516,
+        "min": 0.034433
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 21,
+        "median": 0.048472,
+        "min": 0.048106
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 31,
+        "median": 0.032373,
+        "min": 0.031922
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 11,
+        "median": 0.094878,
+        "min": 0.092776
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 414,
+        "median": 0.002410542,
+        "min": 0.002356833
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 536,
+        "median": 0.001860625,
+        "min": 0.001815625
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 303,
+        "median": 0.003255292,
+        "min": 0.003188333
+      }
+    },
+    "nested_medium": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 3.2e-05,
+        "min": 3e-05
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 78,
+        "median": 0.0126145,
+        "min": 0.012324
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 88,
+        "median": 0.0113775,
+        "min": 0.011202
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 55,
+        "median": 0.018277,
+        "min": 0.017372
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 38,
+        "median": 0.0264445,
+        "min": 0.025879
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 27,
+        "median": 0.038491,
+        "min": 0.037534
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 39,
+        "median": 0.025319,
+        "min": 0.024605
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 12,
+        "median": 0.086594,
+        "min": 0.084507
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 354,
+        "median": 0.002778333,
+        "min": 0.002654833
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 438,
+        "median": 0.002272917,
+        "min": 0.002201834
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 282,
+        "median": 0.003487271,
+        "min": 0.003403875
+      }
+    },
+    "numeric_large": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 1085,
+        "median": 0.00089,
+        "min": 0.000846
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.47163,
+        "min": 0.470517
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 4,
+        "median": 0.2519005,
+        "min": 0.250944
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.399235,
+        "min": 0.39898
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.743426,
+        "min": 0.742434
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.730599,
+        "min": 1.725178
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.638985,
+        "min": 0.636259
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 5.373214,
+        "min": 5.308266
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 8,
+        "median": 0.1254139,
+        "min": 0.1214564
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 17,
+        "median": 0.0622565,
+        "min": 0.06106975
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 6,
+        "median": 0.1862312,
+        "min": 0.1804494
+      }
+    },
+    "strings_large": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 1021,
+        "median": 0.000925,
+        "min": 0.000855
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 9,
+        "median": 0.121621,
+        "min": 0.120876
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 9,
+        "median": 0.123215,
+        "min": 0.120966
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 8,
+        "median": 0.1256605,
+        "min": 0.124728
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.528159,
+        "min": 1.52775
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.553218,
+        "min": 1.552927
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.838526,
+        "min": 1.837915
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.616377,
+        "min": 1.609248
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 19,
+        "median": 0.053579,
+        "min": 0.05290192
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 16,
+        "median": 0.06437052,
+        "min": 0.0555035
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 13,
+        "median": 0.07743725,
+        "min": 0.07659058
+      }
+    },
+    "records_large": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 1063,
+        "median": 0.000907,
+        "min": 0.000862
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 4,
+        "median": 0.3295145,
+        "min": 0.327237
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.332047,
+        "min": 0.330635
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.466007,
+        "min": 0.464357
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.725284,
+        "min": 0.725005
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.98001,
+        "min": 0.979883
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.364567,
+        "min": 1.358808
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.931368,
+        "min": 1.917075
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 18,
+        "median": 0.05670292,
+        "min": 0.05578421
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 23,
+        "median": 0.04420729,
+        "min": 0.04348408
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 14,
+        "median": 0.07376521,
+        "min": 0.07103396
+      }
+    },
+    "nested_large": {
+      "read_file": {
+        "status": "ok",
+        "nreps": 1035,
+        "median": 0.0009,
+        "min": 0.000854
+      },
+      "json_fortran": {
+        "status": "ok",
+        "nreps": 4,
+        "median": 0.2630795,
+        "min": 0.26279
+      },
+      "json_fortran_c": {
+        "status": "ok",
+        "nreps": 5,
+        "median": 0.237028,
+        "min": 0.23571
+      },
+      "jsonf": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.377631,
+        "min": 0.375261
+      },
+      "tomlf": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.534395,
+        "min": 0.531378
+      },
+      "rojff": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.775044,
+        "min": 0.771037
+      },
+      "jonquil": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.505459,
+        "min": 1.503885
+      },
+      "fson": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 1.744611,
+        "min": 1.73805
+      },
+      "json": {
+        "status": "ok",
+        "nreps": 16,
+        "median": 0.06560185,
+        "min": 0.06474575
+      },
+      "ujson": {
+        "status": "ok",
+        "nreps": 20,
+        "median": 0.05139123,
+        "min": 0.05098342
+      },
+      "rapidjson": {
+        "status": "ok",
+        "nreps": 13,
+        "median": 0.07899417,
+        "min": 0.07805833
+      }
+    }
+  }
+}
