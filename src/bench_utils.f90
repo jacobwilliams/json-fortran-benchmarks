@@ -26,6 +26,7 @@ module bench_utils
     private
 
     public :: bench_init, bench_continue, bench_start, bench_stop, bench_report, bench_fail
+    public :: bench_read_whole_file
 
     character(len=:),allocatable,public :: bench_file  !! the JSON file to parse
 
@@ -123,6 +124,25 @@ contains
         write(output_unit,'(A,1X,A,1X,A)') 'FAIL', lib, msg
         error stop 1
     end subroutine bench_fail
+
+    subroutine bench_read_whole_file(filename, str, istat)
+        !! read the entire file into a string (unformatted stream, one `read`).
+        character(len=*),intent(in) :: filename
+        character(len=:),allocatable,intent(out) :: str
+        integer,intent(out) :: istat
+        integer :: iunit, filesize
+
+        open(newunit=iunit, file=filename, status='OLD', action='READ', &
+             form='UNFORMATTED', access='STREAM', iostat=istat)
+        if (istat /= 0) return
+        inquire(unit=iunit, size=filesize, iostat=istat)
+        if (istat == 0) then
+            allocate(character(len=filesize) :: str)
+            read(iunit, pos=1, iostat=istat) str
+        end if
+        close(iunit)
+
+    end subroutine bench_read_whole_file
 
     pure subroutine sort(a)
         !! simple insertion sort (n is small).

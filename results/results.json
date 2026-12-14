@@ -98,75 +98,93 @@
     "canada": {
       "read_file": {
         "status": "ok",
-        "nreps": 8865,
-        "median": 0.000104,
-        "min": 9.6e-05
+        "nreps": 9298,
+        "median": 0.0001,
+        "min": 9.5e-05
       },
       "json_fortran": {
         "status": "ok",
-        "nreps": 19,
-        "median": 0.054491,
-        "min": 0.05144
+        "nreps": 20,
+        "median": 0.050251,
+        "min": 0.049501
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 37,
-        "median": 0.027333,
-        "min": 0.026621
+        "median": 0.027096,
+        "min": 0.026628
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 20,
+        "median": 0.0497685,
+        "min": 0.048905
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 39,
+        "median": 0.025828,
+        "min": 0.025261
       },
       "jsonf": {
         "status": "ok",
         "nreps": 22,
-        "median": 0.046247,
-        "min": 0.044937
+        "median": 0.0459355,
+        "min": 0.044964
       },
       "tomlf": {
         "status": "ok",
         "nreps": 12,
-        "median": 0.085843,
-        "min": 0.084514
+        "median": 0.086613,
+        "min": 0.085719
       },
       "rojff": {
         "status": "ok",
-        "nreps": 6,
-        "median": 0.1908665,
-        "min": 0.188638
+        "nreps": 5,
+        "median": 0.203141,
+        "min": 0.191649
       },
       "jonquil": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.344637,
-        "min": 0.343795
+        "median": 0.33349,
+        "min": 0.332279
       },
       "fson": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.612397,
-        "min": 0.611477
+        "median": 0.595687,
+        "min": 0.594639
       },
       "fyajl": {
         "status": "ok",
-        "nreps": 9,
-        "median": 0.117935,
-        "min": 0.111938
+        "nreps": 10,
+        "median": 0.1056515,
+        "min": 0.104041
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 21,
+        "median": 0.048288,
+        "min": 0.047659
       },
       "json": {
         "status": "ok",
-        "nreps": 75,
-        "median": 0.01334904,
-        "min": 0.01302779
+        "nreps": 64,
+        "median": 0.01358844,
+        "min": 0.01305038
       },
       "ujson": {
         "status": "ok",
-        "nreps": 158,
-        "median": 0.006204729,
-        "min": 0.005903875
+        "nreps": 164,
+        "median": 0.006047479,
+        "min": 0.005755625
       },
       "rapidjson": {
         "status": "ok",
-        "nreps": 48,
-        "median": 0.02079688,
-        "min": 0.01991658
+        "nreps": 51,
+        "median": 0.01979312,
+        "min": 0.01930663
       }
     },
     "numeric_small": {
@@ -178,69 +196,87 @@
       },
       "json_fortran": {
         "status": "ok",
-        "nreps": 2868,
-        "median": 0.000345,
-        "min": 0.000315
+        "nreps": 2888,
+        "median": 0.000344,
+        "min": 0.000316
       },
       "json_fortran_c": {
         "status": "ok",
-        "nreps": 5104,
-        "median": 0.000193,
-        "min": 0.000178
+        "nreps": 5170,
+        "median": 0.000192,
+        "min": 0.000177
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 2963,
+        "median": 0.000334,
+        "min": 0.000309
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 5367,
+        "median": 0.000185,
+        "min": 0.00017
       },
       "jsonf": {
         "status": "ok",
-        "nreps": 3345,
-        "median": 0.000296,
-        "min": 0.00027
+        "nreps": 3370,
+        "median": 0.000295,
+        "min": 0.000271
       },
       "tomlf": {
         "status": "ok",
-        "nreps": 1951,
-        "median": 0.000509,
-        "min": 0.000473
+        "nreps": 1944,
+        "median": 0.000511,
+        "min": 0.000466
       },
       "rojff": {
         "status": "ok",
         "nreps": 759,
-        "median": 0.001311,
-        "min": 0.001188
+        "median": 0.001297,
+        "min": 0.001195
       },
       "jonquil": {
         "status": "ok",
-        "nreps": 2336,
-        "median": 0.000418,
-        "min": 0.000384
+        "nreps": 2389,
+        "median": 0.000415,
+        "min": 0.000382
       },
       "fson": {
         "status": "ok",
-        "nreps": 248,
-        "median": 0.0039995,
-        "min": 0.003809
+        "nreps": 253,
+        "median": 0.003917,
+        "min": 0.003707
       },
       "fyajl": {
         "status": "ok",
-        "nreps": 1302,
-        "median": 0.000765,
-        "min": 0.000708
+        "nreps": 1338,
+        "median": 0.000743,
+        "min": 0.000679
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 2892,
+        "median": 0.0003435,
+        "min": 0.000315
       },
       "json": {
         "status": "ok",
         "nreps": 10000,
-        "median": 9.566697e-05,
-        "min": 8.766702e-05
+        "median": 9.674998e-05,
+        "min": 8.8042e-05
       },
       "ujson": {
         "status": "ok",
         "nreps": 10000,
-        "median": 4.708394e-05,
-        "min": 4.358299e-05
+        "median": 4.645903e-05,
+        "min": 4.320801e-05
       },
       "rapidjson": {
         "status": "ok",
-        "nreps": 7262,
-        "median": 0.000136,
-        "min": 0.000124042
+        "nreps": 7152,
+        "median": 0.0001381671,
+        "min": 0.000126875
       }
     },
     "strings_small": {
@@ -253,68 +289,86 @@
       "json_fortran": {
         "status": "ok",
         "nreps": 10000,
-        "median": 7.2e-05,
-        "min": 6.5e-05
+        "median": 7e-05,
+        "min": 6.4e-05
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 10000,
         "median": 7.1e-05,
-        "min": 6.4e-05
+        "min": 6.5e-05
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 6.6e-05,
+        "min": 6e-05
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 6.7e-05,
+        "min": 6.1e-05
       },
       "jsonf": {
         "status": "ok",
         "nreps": 10000,
-        "median": 7.2e-05,
+        "median": 7.1e-05,
         "min": 6.5e-05
       },
       "tomlf": {
         "status": "ok",
-        "nreps": 1277,
-        "median": 0.000779,
-        "min": 0.000716
+        "nreps": 1255,
+        "median": 0.000791,
+        "min": 0.000733
       },
       "rojff": {
         "status": "ok",
-        "nreps": 1238,
-        "median": 0.000801,
-        "min": 0.000734
+        "nreps": 1234,
+        "median": 0.000803,
+        "min": 0.000727
       },
       "jonquil": {
         "status": "ok",
-        "nreps": 1304,
-        "median": 0.000759,
-        "min": 0.000698
+        "nreps": 1297,
+        "median": 0.00076,
+        "min": 0.000706
       },
       "fson": {
         "status": "ok",
-        "nreps": 1120,
-        "median": 0.00089,
-        "min": 0.000811
+        "nreps": 1132,
+        "median": 0.000881,
+        "min": 0.000788
       },
       "fyajl": {
         "status": "ok",
-        "nreps": 2682,
-        "median": 0.00037,
-        "min": 0.000349
+        "nreps": 2635,
+        "median": 0.000373,
+        "min": 0.000336
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 8.7e-05,
+        "min": 7.8e-05
       },
       "json": {
         "status": "ok",
         "nreps": 10000,
-        "median": 3.020803e-05,
-        "min": 2.795807e-05
+        "median": 3.029208e-05,
+        "min": 2.816704e-05
       },
       "ujson": {
         "status": "ok",
         "nreps": 10000,
-        "median": 3.012503e-05,
-        "min": 2.799998e-05
+        "median": 3.012491e-05,
+        "min": 2.795795e-05
       },
       "rapidjson": {
         "status": "ok",
         "nreps": 10000,
-        "median": 4.658394e-05,
-        "min": 4.329206e-05
+        "median": 4.658301e-05,
+        "min": 4.341698e-05
       }
     },
     "records_small": {
@@ -326,69 +380,87 @@
       },
       "json_fortran": {
         "status": "ok",
-        "nreps": 5923,
-        "median": 0.000167,
-        "min": 0.000153
+        "nreps": 5975,
+        "median": 0.000165,
+        "min": 0.000151
       },
       "json_fortran_c": {
         "status": "ok",
-        "nreps": 5855,
-        "median": 0.000166,
-        "min": 0.000146
+        "nreps": 6118,
+        "median": 0.00016,
+        "min": 0.000145
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 6156,
+        "median": 0.00016,
+        "min": 0.000145
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 6616,
+        "median": 0.000149,
+        "min": 0.000137
       },
       "jsonf": {
         "status": "ok",
-        "nreps": 4300,
-        "median": 0.00023,
-        "min": 0.000208
+        "nreps": 4280,
+        "median": 0.000231,
+        "min": 0.00021
       },
       "tomlf": {
         "status": "ok",
-        "nreps": 2621,
-        "median": 0.000376,
-        "min": 0.000347
+        "nreps": 2640,
+        "median": 0.000377,
+        "min": 0.000338
       },
       "rojff": {
         "status": "ok",
-        "nreps": 1922,
-        "median": 0.000514,
-        "min": 0.000471
+        "nreps": 1959,
+        "median": 0.000507,
+        "min": 0.000452
       },
       "jonquil": {
         "status": "ok",
-        "nreps": 3027,
-        "median": 0.000327,
-        "min": 0.000294
+        "nreps": 3018,
+        "median": 0.000329,
+        "min": 0.000297
       },
       "fson": {
         "status": "ok",
-        "nreps": 1005,
-        "median": 0.000989,
-        "min": 0.000921
+        "nreps": 1022,
+        "median": 0.000972,
+        "min": 0.000902
       },
       "fyajl": {
         "status": "ok",
-        "nreps": 2555,
-        "median": 0.000378,
-        "min": 0.000347
+        "nreps": 2710,
+        "median": 0.000365,
+        "min": 0.000336
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 9.8e-05,
+        "min": 9e-05
       },
       "json": {
         "status": "ok",
         "nreps": 10000,
-        "median": 3.087497e-05,
-        "min": 2.866692e-05
+        "median": 3.158301e-05,
+        "min": 2.908299e-05
       },
       "ujson": {
         "status": "ok",
         "nreps": 10000,
-        "median": 2.591603e-05,
-        "min": 2.379203e-05
+        "median": 2.587494e-05,
+        "min": 2.375001e-05
       },
       "rapidjson": {
         "status": "ok",
         "nreps": 10000,
-        "median": 4.40001e-05,
-        "min": 4.025002e-05
+        "median": 4.299998e-05,
+        "min": 3.975001e-05
       }
     },
     "nested_small": {
@@ -400,57 +472,75 @@
       },
       "json_fortran": {
         "status": "ok",
-        "nreps": 7253,
+        "nreps": 7244,
         "median": 0.000136,
-        "min": 0.000124
+        "min": 0.000123
       },
       "json_fortran_c": {
         "status": "ok",
-        "nreps": 7837,
-        "median": 0.000125,
-        "min": 0.000115
+        "nreps": 7315,
+        "median": 0.000136,
+        "min": 0.000116
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 7623,
+        "median": 0.000129,
+        "min": 0.000118
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 8310,
+        "median": 0.000119,
+        "min": 0.000109
       },
       "jsonf": {
         "status": "ok",
-        "nreps": 5221,
-        "median": 0.000189,
-        "min": 0.000174
+        "nreps": 5192,
+        "median": 0.00019,
+        "min": 0.000173
       },
       "tomlf": {
         "status": "ok",
-        "nreps": 3651,
-        "median": 0.00027,
+        "nreps": 3635,
+        "median": 0.000271,
         "min": 0.000247
       },
       "rojff": {
         "status": "ok",
-        "nreps": 2408,
-        "median": 0.000412,
-        "min": 0.000376
+        "nreps": 2364,
+        "median": 0.000416,
+        "min": 0.00038
       },
       "jonquil": {
         "status": "ok",
-        "nreps": 4163,
+        "nreps": 4216,
         "median": 0.000235,
-        "min": 0.000215
+        "min": 0.000213
       },
       "fson": {
         "status": "ok",
-        "nreps": 1053,
-        "median": 0.000943,
-        "min": 0.000871
+        "nreps": 1055,
+        "median": 0.000931,
+        "min": 0.000874
       },
       "fyajl": {
         "status": "ok",
-        "nreps": 2532,
+        "nreps": 2547,
         "median": 0.000389,
-        "min": 0.000362
+        "min": 0.000363
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 10000,
+        "median": 9.6e-05,
+        "min": 8.6e-05
       },
       "json": {
         "status": "ok",
         "nreps": 10000,
-        "median": 2.5791e-05,
-        "min": 2.3667e-05
+        "median": 2.566702e-05,
+        "min": 2.370903e-05
       },
       "ujson": {
         "status": "ok",
@@ -461,156 +551,192 @@
       "rapidjson": {
         "status": "ok",
         "nreps": 10000,
-        "median": 3.587501e-05,
-        "min": 3.333308e-05
+        "median": 3.591692e-05,
+        "min": 3.316603e-05
       }
     },
     "numeric_medium": {
       "read_file": {
         "status": "ok",
         "nreps": 10000,
-        "median": 3.3e-05,
+        "median": 3.2e-05,
         "min": 3e-05
       },
       "json_fortran": {
         "status": "ok",
-        "nreps": 43,
-        "median": 0.023142,
-        "min": 0.0227
+        "nreps": 44,
+        "median": 0.0230365,
+        "min": 0.022551
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 80,
-        "median": 0.012536,
-        "min": 0.012281
+        "median": 0.012461,
+        "min": 0.012309
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 45,
+        "median": 0.022334,
+        "min": 0.02185
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 84,
+        "median": 0.0119425,
+        "min": 0.011754
       },
       "jsonf": {
         "status": "ok",
         "nreps": 51,
-        "median": 0.019581,
-        "min": 0.019328
+        "median": 0.019622,
+        "min": 0.019258
       },
       "tomlf": {
         "status": "ok",
         "nreps": 27,
-        "median": 0.037148,
-        "min": 0.036097
+        "median": 0.037099,
+        "min": 0.036251
       },
       "rojff": {
         "status": "ok",
         "nreps": 12,
-        "median": 0.0857485,
-        "min": 0.084374
+        "median": 0.0863765,
+        "min": 0.084981
       },
       "jonquil": {
         "status": "ok",
-        "nreps": 33,
-        "median": 0.030154,
-        "min": 0.029706
+        "nreps": 34,
+        "median": 0.0300255,
+        "min": 0.029453
       },
       "fson": {
         "status": "ok",
         "nreps": 4,
-        "median": 0.2704555,
-        "min": 0.268422
+        "median": 0.2685065,
+        "min": 0.264514
       },
       "fyajl": {
         "status": "ok",
-        "nreps": 20,
-        "median": 0.0494315,
-        "min": 0.04845
+        "nreps": 21,
+        "median": 0.048664,
+        "min": 0.04797
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 46,
+        "median": 0.021867,
+        "min": 0.020953
       },
       "json": {
         "status": "ok",
-        "nreps": 163,
-        "median": 0.005918834,
-        "min": 0.005736291
+        "nreps": 169,
+        "median": 0.005880125,
+        "min": 0.005756417
       },
       "ujson": {
         "status": "ok",
-        "nreps": 344,
-        "median": 0.002869542,
-        "min": 0.002704416
+        "nreps": 351,
+        "median": 0.002820417,
+        "min": 0.002699125
       },
       "rapidjson": {
         "status": "ok",
         "nreps": 117,
-        "median": 0.008508291,
-        "min": 0.00827125
+        "median": 0.008525875,
+        "min": 0.0082615
       }
     },
     "strings_medium": {
       "read_file": {
         "status": "ok",
         "nreps": 10000,
-        "median": 3.3e-05,
+        "median": 3.2e-05,
         "min": 3e-05
       },
       "json_fortran": {
         "status": "ok",
-        "nreps": 172,
-        "median": 0.0057835,
-        "min": 0.005674
+        "nreps": 169,
+        "median": 0.005899,
+        "min": 0.005829
       },
       "json_fortran_c": {
         "status": "ok",
-        "nreps": 173,
-        "median": 0.005743,
-        "min": 0.00568
+        "nreps": 168,
+        "median": 0.005906,
+        "min": 0.005847
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 176,
+        "median": 0.005631,
+        "min": 0.005565
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 178,
+        "median": 0.005582,
+        "min": 0.005509
       },
       "jsonf": {
         "status": "ok",
         "nreps": 166,
-        "median": 0.005998,
-        "min": 0.005804
+        "median": 0.0059655,
+        "min": 0.005855
       },
       "tomlf": {
         "status": "ok",
         "nreps": 14,
-        "median": 0.0745555,
-        "min": 0.073417
+        "median": 0.0739575,
+        "min": 0.072781
       },
       "rojff": {
         "status": "ok",
-        "nreps": 13,
-        "median": 0.07663,
-        "min": 0.075261
+        "nreps": 14,
+        "median": 0.0761225,
+        "min": 0.075571
       },
       "jonquil": {
         "status": "ok",
         "nreps": 14,
-        "median": 0.0736555,
-        "min": 0.072953
+        "median": 0.0755865,
+        "min": 0.072835
       },
       "fson": {
         "status": "ok",
         "nreps": 13,
-        "median": 0.082502,
-        "min": 0.08145
+        "median": 0.081251,
+        "min": 0.079433
       },
       "fyajl": {
         "status": "ok",
-        "nreps": 30,
-        "median": 0.033292,
-        "min": 0.03288
+        "nreps": 31,
+        "median": 0.032818,
+        "min": 0.032415
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 139,
+        "median": 0.007231,
+        "min": 0.006787
       },
       "json": {
         "status": "ok",
-        "nreps": 389,
-        "median": 0.002510334,
-        "min": 0.002224209
+        "nreps": 385,
+        "median": 0.002548333,
+        "min": 0.00227
       },
       "ujson": {
         "status": "ok",
-        "nreps": 363,
-        "median": 0.002705959,
-        "min": 0.002371709
+        "nreps": 394,
+        "median": 0.002486208,
+        "min": 0.0023585
       },
       "rapidjson": {
         "status": "ok",
-        "nreps": 281,
-        "median": 0.003503333,
-        "min": 0.003348209
+        "nreps": 277,
+        "median": 0.003604542,
+        "min": 0.003360792
       }
     },
     "records_medium": {
@@ -618,369 +744,459 @@
         "status": "ok",
         "nreps": 10000,
         "median": 3.2e-05,
-        "min": 2.9e-05
+        "min": 3e-05
       },
       "json_fortran": {
         "status": "ok",
-        "nreps": 63,
-        "median": 0.01598,
-        "min": 0.015667
+        "nreps": 60,
+        "median": 0.016611,
+        "min": 0.015825
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 67,
-        "median": 0.014864,
-        "min": 0.014574
+        "median": 0.014895,
+        "min": 0.01457
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 65,
+        "median": 0.015365,
+        "min": 0.014992
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 70,
+        "median": 0.0142375,
+        "min": 0.013889
       },
       "jsonf": {
         "status": "ok",
-        "nreps": 45,
-        "median": 0.022557,
-        "min": 0.021824
+        "nreps": 44,
+        "median": 0.022612,
+        "min": 0.021968
       },
       "tomlf": {
         "status": "ok",
         "nreps": 28,
-        "median": 0.036557,
-        "min": 0.035826
+        "median": 0.036598,
+        "min": 0.035651
       },
       "rojff": {
         "status": "ok",
-        "nreps": 20,
-        "median": 0.050101,
-        "min": 0.048484
+        "nreps": 21,
+        "median": 0.048416,
+        "min": 0.045684
       },
       "jonquil": {
         "status": "ok",
-        "nreps": 29,
-        "median": 0.034908,
-        "min": 0.032389
+        "nreps": 30,
+        "median": 0.0334605,
+        "min": 0.031715
       },
       "fson": {
         "status": "ok",
         "nreps": 11,
-        "median": 0.09326,
-        "min": 0.092268
+        "median": 0.09402,
+        "min": 0.092383
       },
       "fyajl": {
         "status": "ok",
         "nreps": 29,
-        "median": 0.035067,
-        "min": 0.034456
+        "median": 0.034594,
+        "min": 0.034022
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 114,
+        "median": 0.0087705,
+        "min": 0.00854
       },
       "json": {
         "status": "ok",
-        "nreps": 411,
-        "median": 0.002403292,
-        "min": 0.0023525
+        "nreps": 420,
+        "median": 0.0023545,
+        "min": 0.002285958
       },
       "ujson": {
         "status": "ok",
         "nreps": 520,
-        "median": 0.00190227,
-        "min": 0.001843208
+        "median": 0.001898188,
+        "min": 0.0018255
       },
       "rapidjson": {
         "status": "ok",
-        "nreps": 293,
-        "median": 0.003362625,
-        "min": 0.003254625
+        "nreps": 301,
+        "median": 0.003280083,
+        "min": 0.003218875
       }
     },
     "nested_medium": {
       "read_file": {
         "status": "ok",
         "nreps": 10000,
-        "median": 3.2e-05,
+        "median": 3.3e-05,
         "min": 3e-05
       },
       "json_fortran": {
         "status": "ok",
         "nreps": 79,
-        "median": 0.012688,
-        "min": 0.012264
+        "median": 0.01268,
+        "min": 0.012231
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 87,
-        "median": 0.011413,
-        "min": 0.011104
+        "median": 0.011534,
+        "min": 0.011206
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 83,
+        "median": 0.011964,
+        "min": 0.011635
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 91,
+        "median": 0.010911,
+        "min": 0.010689
       },
       "jsonf": {
         "status": "ok",
         "nreps": 56,
-        "median": 0.0179365,
-        "min": 0.01742
+        "median": 0.0179295,
+        "min": 0.017413
       },
       "tomlf": {
         "status": "ok",
         "nreps": 38,
-        "median": 0.0267575,
-        "min": 0.025885
+        "median": 0.0265995,
+        "min": 0.025662
       },
       "rojff": {
         "status": "ok",
-        "nreps": 26,
-        "median": 0.038787,
-        "min": 0.038028
+        "nreps": 27,
+        "median": 0.038083,
+        "min": 0.037497
       },
       "jonquil": {
         "status": "ok",
-        "nreps": 40,
-        "median": 0.025009,
-        "min": 0.024621
+        "nreps": 39,
+        "median": 0.025279,
+        "min": 0.02455
       },
       "fson": {
         "status": "ok",
         "nreps": 12,
-        "median": 0.0880665,
-        "min": 0.086765
+        "median": 0.086314,
+        "min": 0.085054
       },
       "fyajl": {
         "status": "ok",
         "nreps": 29,
-        "median": 0.03507,
-        "min": 0.034449
+        "median": 0.034621,
+        "min": 0.033563
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 123,
+        "median": 0.008115,
+        "min": 0.007896
       },
       "json": {
         "status": "ok",
-        "nreps": 331,
-        "median": 0.002993834,
-        "min": 0.00271175
+        "nreps": 348,
+        "median": 0.002829896,
+        "min": 0.002744333
       },
       "ujson": {
         "status": "ok",
-        "nreps": 420,
-        "median": 0.002332333,
-        "min": 0.002227959
+        "nreps": 426,
+        "median": 0.002315208,
+        "min": 0.002190125
       },
       "rapidjson": {
         "status": "ok",
-        "nreps": 225,
-        "median": 0.003665958,
-        "min": 0.00344
+        "nreps": 278,
+        "median": 0.003530417,
+        "min": 0.003407417
       }
     },
     "numeric_large": {
       "read_file": {
         "status": "ok",
-        "nreps": 1010,
-        "median": 0.000957,
-        "min": 0.000864
+        "nreps": 1069,
+        "median": 0.000917,
+        "min": 0.00086
       },
       "json_fortran": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.493892,
-        "min": 0.4732
+        "median": 0.470893,
+        "min": 0.469725
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 4,
-        "median": 0.254661,
-        "min": 0.253564
+        "median": 0.259996,
+        "min": 0.255869
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.465167,
+        "min": 0.465159
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 5,
+        "median": 0.249168,
+        "min": 0.245107
       },
       "jsonf": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.424759,
-        "min": 0.409682
+        "median": 0.404976,
+        "min": 0.399168
       },
       "tomlf": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.757344,
-        "min": 0.755694
+        "median": 0.75755,
+        "min": 0.75611
       },
       "rojff": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.861942,
-        "min": 1.859918
+        "median": 1.748259,
+        "min": 1.741189
       },
       "jonquil": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.628782,
-        "min": 0.622167
+        "median": 0.631038,
+        "min": 0.630162
       },
       "fson": {
         "status": "ok",
         "nreps": 3,
-        "median": 5.482031,
-        "min": 5.40607
+        "median": 5.407442,
+        "min": 5.40574
       },
       "fyajl": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.964415,
-        "min": 0.94682
+        "median": 1.030407,
+        "min": 1.018483
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 3,
+        "median": 0.436196,
+        "min": 0.422261
       },
       "json": {
         "status": "ok",
         "nreps": 9,
-        "median": 0.1249838,
-        "min": 0.1221802
+        "median": 0.1238195,
+        "min": 0.1218012
       },
       "ujson": {
         "status": "ok",
         "nreps": 16,
-        "median": 0.06215267,
-        "min": 0.06164846
+        "median": 0.06348406,
+        "min": 0.061907
       },
       "rapidjson": {
         "status": "ok",
         "nreps": 6,
-        "median": 0.18852,
-        "min": 0.186047
+        "median": 0.183415,
+        "min": 0.1815025
       }
     },
     "strings_large": {
       "read_file": {
         "status": "ok",
-        "nreps": 1084,
-        "median": 0.000906,
+        "nreps": 1081,
+        "median": 0.000909,
         "min": 0.000854
       },
       "json_fortran": {
         "status": "ok",
         "nreps": 9,
-        "median": 0.124074,
-        "min": 0.122739
+        "median": 0.121814,
+        "min": 0.120436
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 9,
-        "median": 0.121639,
-        "min": 0.120391
+        "median": 0.124098,
+        "min": 0.122792
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 9,
+        "median": 0.119084,
+        "min": 0.117743
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 9,
+        "median": 0.118682,
+        "min": 0.116657
       },
       "jsonf": {
         "status": "ok",
         "nreps": 8,
-        "median": 0.1378265,
-        "min": 0.128915
+        "median": 0.1270875,
+        "min": 0.124061
       },
       "tomlf": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.609587,
-        "min": 1.608957
+        "median": 1.563912,
+        "min": 1.554624
       },
       "rojff": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.592916,
-        "min": 1.579934
+        "median": 1.598258,
+        "min": 1.57475
       },
       "jonquil": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.875132,
-        "min": 1.852947
+        "median": 1.87372,
+        "min": 1.85584
       },
       "fson": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.652366,
-        "min": 1.619681
+        "median": 1.634737,
+        "min": 1.628563
       },
       "fyajl": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.687018,
-        "min": 0.67283
+        "median": 0.660347,
+        "min": 0.659109
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 7,
+        "median": 0.143396,
+        "min": 0.141698
       },
       "json": {
         "status": "ok",
-        "nreps": 17,
-        "median": 0.05937696,
-        "min": 0.05824342
+        "nreps": 18,
+        "median": 0.05676685,
+        "min": 0.0545875
       },
       "ujson": {
         "status": "ok",
         "nreps": 16,
-        "median": 0.06461369,
-        "min": 0.05782879
+        "median": 0.06479023,
+        "min": 0.05740221
       },
       "rapidjson": {
         "status": "ok",
         "nreps": 13,
-        "median": 0.08066062,
-        "min": 0.07722612
+        "median": 0.07973467,
+        "min": 0.07694233
       }
     },
     "records_large": {
       "read_file": {
         "status": "ok",
-        "nreps": 1027,
-        "median": 0.000942,
-        "min": 0.000867
+        "nreps": 1062,
+        "median": 0.000931,
+        "min": 0.000864
       },
       "json_fortran": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.343088,
-        "min": 0.33553
+        "median": 0.342567,
+        "min": 0.339486
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 4,
-        "median": 0.3076045,
-        "min": 0.306254
+        "median": 0.30658,
+        "min": 0.305824
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 4,
+        "median": 0.320069,
+        "min": 0.319096
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 4,
+        "median": 0.294459,
+        "min": 0.292708
       },
       "jsonf": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.481168,
-        "min": 0.476604
+        "median": 0.471302,
+        "min": 0.470134
       },
       "tomlf": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.738546,
-        "min": 0.732987
+        "median": 0.731396,
+        "min": 0.731134
       },
       "rojff": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.010958,
-        "min": 0.996104
+        "median": 1.014901,
+        "min": 1.010948
       },
       "jonquil": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.377123,
-        "min": 1.369851
+        "median": 1.381824,
+        "min": 1.378314
       },
       "fson": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.899187,
-        "min": 1.89903
+        "median": 1.892619,
+        "min": 1.884994
       },
       "fyajl": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.708383,
-        "min": 0.703868
+        "median": 0.689468,
+        "min": 0.686122
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 6,
+        "median": 0.177922,
+        "min": 0.176841
       },
       "json": {
         "status": "ok",
-        "nreps": 17,
-        "median": 0.05851454,
-        "min": 0.05706408
+        "nreps": 18,
+        "median": 0.05729067,
+        "min": 0.05635196
       },
       "ujson": {
         "status": "ok",
-        "nreps": 22,
-        "median": 0.04523177,
-        "min": 0.04432554
+        "nreps": 23,
+        "median": 0.04459375,
+        "min": 0.04385171
       },
       "rapidjson": {
         "status": "ok",
-        "nreps": 14,
-        "median": 0.07470996,
-        "min": 0.07176062
+        "nreps": 13,
+        "median": 0.07749104,
+        "min": 0.07295096
       }
     },
     "nested_large": {
@@ -993,68 +1209,86 @@
       "json_fortran": {
         "status": "ok",
         "nreps": 4,
-        "median": 0.26888,
-        "min": 0.26729
+        "median": 0.266405,
+        "min": 0.264154
       },
       "json_fortran_c": {
         "status": "ok",
         "nreps": 5,
-        "median": 0.241885,
-        "min": 0.241203
+        "median": 0.243702,
+        "min": 0.243458
+      },
+      "json_fortran_str": {
+        "status": "ok",
+        "nreps": 4,
+        "median": 0.267155,
+        "min": 0.263217
+      },
+      "json_fortran_c_str": {
+        "status": "ok",
+        "nreps": 5,
+        "median": 0.226925,
+        "min": 0.225261
       },
       "jsonf": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.383939,
-        "min": 0.380878
+        "median": 0.381822,
+        "min": 0.380036
       },
       "tomlf": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.557454,
-        "min": 0.546971
+        "median": 0.540127,
+        "min": 0.538787
       },
       "rojff": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.79253,
-        "min": 0.786821
+        "median": 0.799641,
+        "min": 0.797529
       },
       "jonquil": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.526388,
-        "min": 1.522878
+        "median": 1.507723,
+        "min": 1.507134
       },
       "fson": {
         "status": "ok",
         "nreps": 3,
-        "median": 1.753829,
-        "min": 1.746303
+        "median": 1.773139,
+        "min": 1.763928
       },
       "fyajl": {
         "status": "ok",
         "nreps": 3,
-        "median": 0.705435,
-        "min": 0.698224
+        "median": 0.691593,
+        "min": 0.684129
+      },
+      "fyajl_str": {
+        "status": "ok",
+        "nreps": 7,
+        "median": 0.162245,
+        "min": 0.159435
       },
       "json": {
         "status": "ok",
         "nreps": 15,
-        "median": 0.06875433,
-        "min": 0.06654708
+        "median": 0.06723017,
+        "min": 0.06596154
       },
       "ujson": {
         "status": "ok",
-        "nreps": 19,
-        "median": 0.05333429,
-        "min": 0.05166471
+        "nreps": 20,
+        "median": 0.05222187,
+        "min": 0.05122317
       },
       "rapidjson": {
         "status": "ok",
         "nreps": 13,
-        "median": 0.08176579,
-        "min": 0.07871696
+        "median": 0.08129404,
+        "min": 0.07890758
       }
     }
   }
