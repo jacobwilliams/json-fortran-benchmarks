@@ -23,5 +23,6 @@ fpm run --profile release tomlf_test
 fpm run --profile release rojff_test
 fpm run --profile release json_fortran_test
 fpm run --profile release jonquil_test
+fpm run --profile release fyajl_test   # SAX parser: no tree is built
 # jsonf needs -fno-tree-pta with gfortran optimizations (see README)
 fpm run --profile release --flag -fno-tree-pta jsonf_test

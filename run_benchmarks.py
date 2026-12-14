@@ -32,6 +32,7 @@ LIBS = [
     ('rojff',          'fortran', None),
     ('jonquil',        'fortran', None),
     ('fson',           'fortran', None),
+    ('fyajl',          'fortran', None),  # SAX parser: no tree is built
     ('json',           'python',  None),
     ('ujson',          'python',  None),
     ('rapidjson',      'python',  None),
@@ -46,6 +47,7 @@ LIB_LABELS = {
     'rojff':          '[rojff](https://gitlab.com/everythingfunctional/rojff)',
     'jonquil':        '[jonquil](https://github.com/toml-f/jonquil)',
     'fson':           '[fson](https://github.com/josephalevin/fson)',
+    'fyajl':          '[fyajl](https://github.com/nncarlson/fyajl) (SAX, no tree)',
     'json':           'Python json',
     'ujson':          'Python ujson',
     'rapidjson':      'Python rapidjson',

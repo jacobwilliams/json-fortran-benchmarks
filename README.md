@@ -11,6 +11,7 @@ Library | Version
 [rojff](https://gitlab.com/everythingfunctional/rojff) | v2.0.3
 [jonquil](https://github.com/toml-f/jonquil) | v0.3.2
 [fson](https://github.com/josephalevin/fson) | v1.0.5 (included in `src/fson.f90`)
+[fyajl](https://github.com/nncarlson/fyajl) | v2.0
 Python [json](https://docs.python.org/3/library/json.html) | Python 3.15.3
 Python [ujson](https://github.com/ultrajson/ultrajson) | 6.1.0
 Python [rapidjson](https://github.com/python-rapidjson/python-rapidjson) | 1.26
@@ -18,6 +19,8 @@ Python [rapidjson](https://github.com/python-rapidjson/python-rapidjson) | 1.26
 `json-fortran (C strtod)` is json-fortran using the `string_to_real_mode=2` option, which uses `strtod` from the C standard library to convert strings to reals.
 
 toml-f doesn't have its own JSON reader, so we use the JSON lexer from the toml-f test suite (`src/json_lexer.f90`). jonquil is the official JSON frontend for toml-f.
+
+fyajl is different from the others: it is a streaming (SAX-style) parser that calls application callbacks for each JSON event, and never builds a JSON tree. The benchmark callbacks ([app/fyajl_callbacks.f90](app/fyajl_callbacks.f90)) only count the events. So the fyajl times cover tokenizing, validation and value conversion, but not building a data structure, which all the other libraries do.
 
 ## Usage
 
@@ -30,7 +33,7 @@ pixi run generate   # generate the benchmark JSON files in data/
 pixi run bench      # run the full benchmark suite (generates the files if necessary)
 ```
 
-The full suite takes about 3.5 minutes. The `run_benchmarks.py` script has options to run a subset, e.g.:
+The full suite takes about 4 minutes. The `run_benchmarks.py` script has options to run a subset, e.g.:
 
 ```
 pixi run python run_benchmarks.py --sizes small,medium --libs json_fortran,jsonf --min-time 0.5
@@ -61,72 +64,77 @@ Run on an Apple M5 MacBook Pro (macOS 27.0) with gfortran 16.2.0 (`fpm --profile
 Library | numeric (16 KB) | strings (11 KB) | records (11 KB) | nested (11 KB)
 --- | ---: | ---: | ---: | ---:
 read file to a string (baseline) | 12.0 µs | 12.0 µs | 12.0 µs | 12.0 µs
-[json-fortran](https://github.com/jacobwilliams/json-fortran) | 345.0 µs | 72.0 µs | 166.0 µs | 135.0 µs
-[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 193.0 µs | 72.0 µs | 157.0 µs | 126.0 µs
-[jsonf](https://github.com/JeffIrwin/jsonf) | 298.0 µs | 72.0 µs | 229.0 µs | 191.0 µs
-[toml-f](https://github.com/toml-f/toml-f) | 514.0 µs | 792.0 µs | 375.0 µs | 270.0 µs
-[rojff](https://gitlab.com/everythingfunctional/rojff) | 1.31 ms | 811.0 µs | 520.0 µs | 413.0 µs
-[jonquil](https://github.com/toml-f/jonquil) | 414.0 µs | 757.0 µs | 322.0 µs | 236.0 µs
-[fson](https://github.com/josephalevin/fson) | 4.01 ms | 885.0 µs | 981.0 µs | 937.0 µs
-Python json | 94.5 µs | 31.2 µs | 31.5 µs | 25.6 µs
-Python ujson | 47.0 µs | 30.3 µs | 25.8 µs | 23.5 µs
-Python rapidjson | 136.5 µs | 46.5 µs | 43.6 µs | 36.0 µs
+[json-fortran](https://github.com/jacobwilliams/json-fortran) | 345.0 µs | 72.0 µs | 167.0 µs | 136.0 µs
+[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 193.0 µs | 71.0 µs | 166.0 µs | 125.0 µs
+[jsonf](https://github.com/JeffIrwin/jsonf) | 296.0 µs | 72.0 µs | 230.0 µs | 189.0 µs
+[toml-f](https://github.com/toml-f/toml-f) | 509.0 µs | 779.0 µs | 376.0 µs | 270.0 µs
+[rojff](https://gitlab.com/everythingfunctional/rojff) | 1.31 ms | 801.0 µs | 514.0 µs | 412.0 µs
+[jonquil](https://github.com/toml-f/jonquil) | 418.0 µs | 759.0 µs | 327.0 µs | 235.0 µs
+[fson](https://github.com/josephalevin/fson) | 4.00 ms | 890.0 µs | 989.0 µs | 943.0 µs
+[fyajl](https://github.com/nncarlson/fyajl) (SAX, no tree) | 765.0 µs | 370.0 µs | 378.0 µs | 389.0 µs
+Python json | 95.7 µs | 30.2 µs | 30.9 µs | 25.8 µs
+Python ujson | 47.1 µs | 30.1 µs | 25.9 µs | 23.4 µs
+Python rapidjson | 136.0 µs | 46.6 µs | 44.0 µs | 35.9 µs
 
 #### Medium files
 
 Library | canada (2.3 MB) | numeric (1.0 MB) | strings (1.0 MB) | records (1.0 MB) | nested (1.0 MB)
 --- | ---: | ---: | ---: | ---: | ---:
-read file to a string (baseline) | 103.0 µs | 33.0 µs | 33.0 µs | 33.0 µs | 32.0 µs
-[json-fortran](https://github.com/jacobwilliams/json-fortran) | 52.54 ms | 23.19 ms | 5.95 ms | 15.85 ms | 12.61 ms
-[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 27.37 ms | 12.46 ms | 6.00 ms | 14.99 ms | 11.38 ms
-[jsonf](https://github.com/JeffIrwin/jsonf) | 47.02 ms | 19.79 ms | 5.89 ms | 22.64 ms | 18.28 ms
-[toml-f](https://github.com/toml-f/toml-f) | 85.99 ms | 36.98 ms | 76.64 ms | 35.52 ms | 26.44 ms
-[rojff](https://gitlab.com/everythingfunctional/rojff) | 188.66 ms | 86.96 ms | 75.55 ms | 48.47 ms | 38.49 ms
-[jonquil](https://github.com/toml-f/jonquil) | 346.81 ms | 29.84 ms | 74.00 ms | 32.37 ms | 25.32 ms
-[fson](https://github.com/josephalevin/fson) | 600.14 ms | 261.56 ms | 81.74 ms | 94.88 ms | 86.59 ms
-Python json | 13.41 ms | 5.79 ms | 2.54 ms | 2.41 ms | 2.78 ms
-Python ujson | 5.96 ms | 2.80 ms | 2.53 ms | 1.86 ms | 2.27 ms
-Python rapidjson | 19.71 ms | 8.79 ms | 3.61 ms | 3.26 ms | 3.49 ms
+read file to a string (baseline) | 104.0 µs | 33.0 µs | 33.0 µs | 32.0 µs | 32.0 µs
+[json-fortran](https://github.com/jacobwilliams/json-fortran) | 54.49 ms | 23.14 ms | 5.78 ms | 15.98 ms | 12.69 ms
+[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 27.33 ms | 12.54 ms | 5.74 ms | 14.86 ms | 11.41 ms
+[jsonf](https://github.com/JeffIrwin/jsonf) | 46.25 ms | 19.58 ms | 6.00 ms | 22.56 ms | 17.94 ms
+[toml-f](https://github.com/toml-f/toml-f) | 85.84 ms | 37.15 ms | 74.56 ms | 36.56 ms | 26.76 ms
+[rojff](https://gitlab.com/everythingfunctional/rojff) | 190.87 ms | 85.75 ms | 76.63 ms | 50.10 ms | 38.79 ms
+[jonquil](https://github.com/toml-f/jonquil) | 344.64 ms | 30.15 ms | 73.66 ms | 34.91 ms | 25.01 ms
+[fson](https://github.com/josephalevin/fson) | 612.40 ms | 270.46 ms | 82.50 ms | 93.26 ms | 88.07 ms
+[fyajl](https://github.com/nncarlson/fyajl) (SAX, no tree) | 117.94 ms | 49.43 ms | 33.29 ms | 35.07 ms | 35.07 ms
+Python json | 13.35 ms | 5.92 ms | 2.51 ms | 2.40 ms | 2.99 ms
+Python ujson | 6.20 ms | 2.87 ms | 2.71 ms | 1.90 ms | 2.33 ms
+Python rapidjson | 20.80 ms | 8.51 ms | 3.50 ms | 3.36 ms | 3.67 ms
 
 #### Large files
 
 Library | numeric (20.0 MB) | strings (20.0 MB) | records (20.1 MB) | nested (20.1 MB)
 --- | ---: | ---: | ---: | ---:
-read file to a string (baseline) | 890.0 µs | 925.0 µs | 907.0 µs | 900.0 µs
-[json-fortran](https://github.com/jacobwilliams/json-fortran) | 471.63 ms | 121.62 ms | 329.51 ms | 263.08 ms
-[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 251.90 ms | 123.22 ms | 332.05 ms | 237.03 ms
-[jsonf](https://github.com/JeffIrwin/jsonf) | 399.24 ms | 125.66 ms | 466.01 ms | 377.63 ms
-[toml-f](https://github.com/toml-f/toml-f) | 743.43 ms | 1.53 s | 725.28 ms | 534.39 ms
-[rojff](https://gitlab.com/everythingfunctional/rojff) | 1.73 s | 1.55 s | 980.01 ms | 775.04 ms
-[jonquil](https://github.com/toml-f/jonquil) | 638.99 ms | 1.84 s | 1.36 s | 1.51 s
-[fson](https://github.com/josephalevin/fson) | 5.37 s | 1.62 s | 1.93 s | 1.74 s
-Python json | 125.41 ms | 53.58 ms | 56.70 ms | 65.60 ms
-Python ujson | 62.26 ms | 64.37 ms | 44.21 ms | 51.39 ms
-Python rapidjson | 186.23 ms | 77.44 ms | 73.77 ms | 78.99 ms
+read file to a string (baseline) | 957.0 µs | 906.0 µs | 942.0 µs | 917.0 µs
+[json-fortran](https://github.com/jacobwilliams/json-fortran) | 493.89 ms | 124.07 ms | 343.09 ms | 268.88 ms
+[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 254.66 ms | 121.64 ms | 307.60 ms | 241.88 ms
+[jsonf](https://github.com/JeffIrwin/jsonf) | 424.76 ms | 137.83 ms | 481.17 ms | 383.94 ms
+[toml-f](https://github.com/toml-f/toml-f) | 757.34 ms | 1.61 s | 738.55 ms | 557.45 ms
+[rojff](https://gitlab.com/everythingfunctional/rojff) | 1.86 s | 1.59 s | 1.01 s | 792.53 ms
+[jonquil](https://github.com/toml-f/jonquil) | 628.78 ms | 1.88 s | 1.38 s | 1.53 s
+[fson](https://github.com/josephalevin/fson) | 5.48 s | 1.65 s | 1.90 s | 1.75 s
+[fyajl](https://github.com/nncarlson/fyajl) (SAX, no tree) | 964.42 ms | 687.02 ms | 708.38 ms | 705.44 ms
+Python json | 124.98 ms | 59.38 ms | 58.51 ms | 68.75 ms
+Python ujson | 62.15 ms | 64.61 ms | 45.23 ms | 53.33 ms
+Python rapidjson | 188.52 ms | 80.66 ms | 74.71 ms | 81.77 ms
 
 #### Throughput on the large files (MB/s, higher is better)
 
 Library | numeric | strings | records | nested
 --- | ---: | ---: | ---: | ---:
-[json-fortran](https://github.com/jacobwilliams/json-fortran) | 42.4 | 164.4 | 61.0 | 76.5
-[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 79.4 | 162.3 | 60.6 | 84.9
-[jsonf](https://github.com/JeffIrwin/jsonf) | 50.1 | 159.2 | 43.2 | 53.3
-[toml-f](https://github.com/toml-f/toml-f) | 26.9 | 13.1 | 27.7 | 37.7
-[rojff](https://gitlab.com/everythingfunctional/rojff) | 11.6 | 12.9 | 20.5 | 26.0
-[jonquil](https://github.com/toml-f/jonquil) | 31.3 | 10.9 | 14.7 | 13.4
-[fson](https://github.com/josephalevin/fson) | 3.7 | 12.4 | 10.4 | 11.5
-Python json | 159.5 | 373.3 | 354.7 | 306.9
-Python ujson | 321.3 | 310.7 | 454.9 | 391.8
-Python rapidjson | 107.4 | 258.3 | 272.6 | 254.9
+[json-fortran](https://github.com/jacobwilliams/json-fortran) | 40.5 | 161.2 | 58.6 | 74.9
+[json-fortran](https://github.com/jacobwilliams/json-fortran) (C strtod) | 78.5 | 164.4 | 65.4 | 83.2
+[jsonf](https://github.com/JeffIrwin/jsonf) | 47.1 | 145.1 | 41.8 | 52.4
+[toml-f](https://github.com/toml-f/toml-f) | 26.4 | 12.4 | 27.2 | 36.1
+[rojff](https://gitlab.com/everythingfunctional/rojff) | 10.7 | 12.6 | 19.9 | 25.4
+[jonquil](https://github.com/toml-f/jonquil) | 31.8 | 10.7 | 14.6 | 13.2
+[fson](https://github.com/josephalevin/fson) | 3.6 | 12.1 | 10.6 | 11.5
+[fyajl](https://github.com/nncarlson/fyajl) (SAX, no tree) | 20.7 | 29.1 | 28.4 | 28.5
+Python json | 160.0 | 336.8 | 343.7 | 292.8
+Python ujson | 321.8 | 309.5 | 444.6 | 377.5
+Python rapidjson | 106.1 | 248.0 | 269.2 | 246.2
 
 ### Observations
 
 * json-fortran (with the C `strtod` option) and jsonf are the fastest Fortran parsers in every category. json-fortran is faster on the structured `records`/`nested` files. jsonf is faster than json-fortran's default (Fortran) string-to-real mode on number-heavy files.
 * Number parsing is the main cost for the Fortran parsers. Switching json-fortran from Fortran `read` to C `strtod` almost halves the time on `numeric` and `canada`.
-* String handling separates the parsers into two groups. json-fortran and jsonf take ~6 ms per MB of string data. toml-f, jonquil, rojff and fson take 75–80 ms, which is more than 10x slower.
-* jonquil is much slower on `canada.json` (347 ms) than on the similar `numeric` file (30 ms per MB). `canada.json` contains a few very long arrays, which suggests that jonquil's array building scales poorly with array length.
+* String handling separates the parsers into two groups. json-fortran and jsonf take ~6 ms per MB of string data. toml-f, jonquil, rojff and fson take ~75–80 ms, which is more than 10x slower.
+* jonquil is much slower on `canada.json` (345 ms) than on the similar `numeric` file (30 ms per MB). `canada.json` contains a few very long arrays, which suggests that jonquil's array building scales poorly with array length.
 * fson is the slowest parser overall. It reads the file one character at a time with formatted I/O.
-* The fastest Fortran parsers are still 2–4x slower than Python's C-based parsers on numbers and strings, and 4–7x slower on the `records`/`nested` files.
+* fyajl runs at a steady ~30 MB/s on every kind of file (~20 MB/s on the number-heavy files, which it converts with Fortran internal `read`). Even though it doesn't build a tree, it is 1.5–5.5x slower than json-fortran and jsonf. Compared with the other tree-building parsers, it is 2–3x faster on strings, and in the same range as toml-f on the structured files. It validates UTF-8 by default and gives detailed error messages with source locations.
+* The fastest Fortran parsers are still 1.5–4x slower than Python's C-based parsers on numbers and strings, and 3–7x slower on the `records`/`nested` files.
 
 ### Notes
 

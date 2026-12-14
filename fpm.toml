@@ -10,6 +10,7 @@ rojff = { git = "https://gitlab.com/everythingfunctional/rojff.git", tag = "v2.0
 json-fortran = { git = "https://github.com/jacobwilliams/json-fortran.git", tag = "10.0.0" }
 toml-f = {git = "https://github.com/toml-f/toml-f.git", tag = "v0.5.2"}
 jonquil = {git = "https://github.com/toml-f/jonquil.git", tag = "v0.3.2"}
+fyajl = {git = "https://github.com/nncarlson/fyajl.git", tag = "v2.0"}
 jsonf = {git = "https://github.com/JeffIrwin/jsonf.git", rev = "9e251352036bae988dd8d9818d003621de10abbb"}  # no tags; latest commit
 
 [build]
